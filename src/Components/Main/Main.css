@@ -1,0 +1,56 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+.main img{
+    margin-top : 150px;
+}
+.main h1{
+    text-align: center;
+    font-size: 2rem;
+    width:70%;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.main h1 span{
+background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+background-clip: text;
+-webkit-background-clip: text;
+color: transparent;
+}
+.main p{
+    text-align: center;
+    font-size: 24px;
+    width:50%;
+    line-height: 40px;
+}
+.main-action{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+.main-connect{
+    padding: 25px 45px;
+    border-radius: 50px;
+    background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+cursor: pointer;
+}
+.my-resume{
+    padding: 25px 75px;
+    border-radius: 50px;
+    border: 2px solid white;
+    cursor: pointer;
+};
+.main-connect:hover{
+    border: 2px solid white;
+}
+.my-resume:hover{
+    border-color: #833AB4;
+}
